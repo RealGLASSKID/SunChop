@@ -1,0 +1,6 @@
+# UniEats Express / UniBites
+.next
+node_modules
+*.log
+.env*.local
+
